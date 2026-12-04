@@ -1,11 +1,14 @@
 flask
+streamlit
 opencv-python
 mediapipe==0.10.14
 tensorflow-cpu==2.15.0
 keras==2.15.0
+tensorboard==2.15.2
 protobuf==4.25.3
 numpy==1.26.4
 pyttsx3
+deep-translator
 pillow
 scikit-learn
 matplotlib

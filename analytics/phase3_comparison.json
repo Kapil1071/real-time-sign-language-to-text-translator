@@ -1,0 +1,29 @@
+[
+  {
+    "model": "A. Existing CNN (ROI 64x64)",
+    "accuracy": 61.66,
+    "precision": 73.39,
+    "recall": 61.66,
+    "f1_score": 60.83,
+    "inference_ms": 24.31,
+    "size_mb": 25.79
+  },
+  {
+    "model": "B. Landmark + Geometric NN",
+    "accuracy": 93.78,
+    "precision": 94.92,
+    "recall": 93.78,
+    "f1_score": 93.76,
+    "inference_ms": 2.41,
+    "size_mb": 0.6
+  },
+  {
+    "model": "C. Hybrid (CNN + Landmarks)",
+    "accuracy": 90.16,
+    "precision": 91.77,
+    "recall": 90.16,
+    "f1_score": 90.19,
+    "inference_ms": 13.53,
+    "size_mb": 1.0
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "mode": "cnn_64x64",
+    "resolved_model": "cnn_64x64",
+    "detected_samples": 220,
+    "total_images": 560,
+    "accuracy_pct": 61.36,
+    "precision_pct": 67.92,
+    "recall_pct": 61.36,
+    "f1_pct": 58.93,
+    "hand_detection_ms": 20.75,
+    "landmark_extraction_ms": 0.082,
+    "feature_calc_ms": 0.098,
+    "inference_ms": 10.47,
+    "total_ms": 31.42,
+    "effective_fps": 31.8,
+    "external_asl_test": {
+      "detected": 14,
+      "total": 27,
+      "correct": 11,
+      "accuracy_on_detected_pct": 78.57
+    }
+  },
+  {
+    "mode": "landmark_63",
+    "resolved_model": "landmark_63",
+    "detected_samples": 220,
+    "total_images": 560,
+    "accuracy_pct": 96.36,
+    "precision_pct": 96.96,
+    "recall_pct": 96.36,
+    "f1_pct": 96.31,
+    "hand_detection_ms": 26.04,
+    "landmark_extraction_ms": 0.093,
+    "feature_calc_ms": 0.114,
+    "inference_ms": 3.93,
+    "total_ms": 30.2,
+    "effective_fps": 33.1,
+    "external_asl_test": {
+      "detected": 14,
+      "total": 27,
+      "correct": 13,
+      "accuracy_on_detected_pct": 92.86
+    }
+  },
+  {
+    "mode": "landmark_geom",
+    "resolved_model": "landmark_geom_103",
+    "detected_samples": 220,
+    "total_images": 560,
+    "accuracy_pct": 91.82,
+    "precision_pct": 93.17,
+    "recall_pct": 91.82,
+    "f1_pct": 91.52,
+    "hand_detection_ms": 23.31,
+    "landmark_extraction_ms": 0.087,
+    "feature_calc_ms": 0.107,
+    "inference_ms": 3.41,
+    "total_ms": 26.93,
+    "effective_fps": 37.1,
+    "external_asl_test": {
+      "detected": 14,
+      "total": 27,
+      "correct": 14,
+      "accuracy_on_detected_pct": 100.0
+    }
+  },
+  {
+    "mode": "hybrid",
+    "resolved_model": "hybrid_cnn_landmark",
+    "detected_samples": 220,
+    "total_images": 560,
+    "accuracy_pct": 91.82,
+    "precision_pct": 93.26,
+    "recall_pct": 91.82,
+    "f1_pct": 91.63,
+    "hand_detection_ms": 21.15,
+    "landmark_extraction_ms": 0.083,
+    "feature_calc_ms": 0.101,
+    "inference_ms": 6.82,
+    "total_ms": 28.17,
+    "effective_fps": 35.5,
+    "external_asl_test": {
+      "detected": 14,
+      "total": 27,
+      "correct": 13,
+      "accuracy_on_detected_pct": 92.86
+    }
+  }
+]
